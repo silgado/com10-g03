@@ -1,0 +1,11 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:23:46 -05 2026
+jose510@com10-g03:~$ getent group docentes estudiantes grp_p2; id doc01; id est01a; id p2_a
+docentes:x:2002:
+estudiantes:x:2001:est01a,est01b,est02a,est02b,est03a,est03b,est04a,est04b,est05a,est05b,est06a,est06b,est07a,est07b,est08a,est08b,est09a,est09b,est10a,est10b,est11a,est11b,est12a,est12b,est13a,est13b,est14a,est14b,est15a,est15b
+grp_p2:x:3100:p2_a,p2_b
+uid=1031(doc01) gid=2002(docentes) groups=2002(docentes)
+uid=1001(est01a) gid=2101(gt01) groups=2101(gt01),2001(estudiantes)
+uid=3201(p2_a) gid=100(users) groups=100(users),3100(grp_p2)

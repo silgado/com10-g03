@@ -1,0 +1,31 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:23:51 -05 2026
+jose510@com10-g03:~$ ls -ld /srv/datos/*; getfacl -p /srv/datos/curso
+-rw-------   1 root root      8192 Nov 24 01:43 /srv/datos/aquota.group
+-rw-------   1 root root      9216 Nov 24 01:43 /srv/datos/aquota.user
+drwxrwxrwt+  2 root root      4096 Dec  6 01:23 /srv/datos/comun
+drwxrws---+  2 root docentes  4096 Oct 15 21:24 /srv/datos/curso
+drwxrwx--T+  2 root docentes  4096 Oct 15 21:24 /srv/datos/entregas
+drwxr-xr-x+ 17 root root      4096 Oct 15 21:24 /srv/datos/grupos
+drwxr-xr-x+ 33 root root      4096 Oct 15 21:24 /srv/datos/home
+drwxr-x---+  2 root root     16384 Oct 15 19:33 /srv/datos/lost+found
+# file: /srv/datos/curso
+# owner: root
+# group: docentes
+# flags: -s-
+user::rwx
+user:svc_respaldo:r-x
+group::rwx
+group:estudiantes:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:user:svc_respaldo:r-x
+default:group::rwx
+default:group:estudiantes:r-x
+default:group:docentes:rwx
+default:mask::rwx
+default:other::---
+

@@ -1,0 +1,15 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:37:56 -05 2026
+jose510@com10-g03:~$ sudo bash /usr/local/sbin/supervision.sh; journalctl -p err -b --no-pager | tail -n 10
+Dec 05 17:33:27 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4000:1::2123]:4460 (1.ntp.ubuntu.com) : No route to host
+Dec 05 17:33:27 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 17:33:28 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4000:1::3123]:4460 (2.ntp.ubuntu.com) : No route to host
+Dec 05 17:33:28 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::3123]:4460 (4.ntp.ubuntu.com) : No route to host
+Dec 05 23:08:50 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 23:11:00 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 23:13:09 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 23:15:19 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 23:18:33 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 05 23:23:58 com10-g03 chronyd[1144]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host

@@ -1,0 +1,29 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:47:47 -05 2026
+jose510@com10-g03:~$ sudo bash /usr/local/sbin/respaldo.sh; sudo ls -lh /respaldo; sudo tar --acls -xzpf /respaldo/datos_20261206_014530.tar.gz -C /tmp/restaurar; sudo diff -r /srv/datos /tmp/restaurar/srv/datos; sudo getfacl -p /tmp/restaurar/srv/datos/curso
+Respaldo creado: /respaldo/datos_20261206_014747.tar.gz
+total 52K
+-rw-r--r-- 1 root root 11K Dec  6 01:42 datos_20261206_014258.tar.gz
+-rw-r--r-- 1 root root 12K Dec  6 01:45 datos_20261206_014530.tar.gz
+-rw-r--r-- 1 root root 12K Dec  6 01:47 datos_20261206_014747.tar.gz
+drwx------ 2 root root 16K Oct 15 19:33 lost+found
+# file: /tmp/restaurar/srv/datos/curso
+# owner: root
+# group: docentes
+# flags: -s-
+user::rwx
+user:svc_respaldo:r-x
+group::rwx
+group:estudiantes:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:user:svc_respaldo:r-x
+default:group::rwx
+default:group:estudiantes:r-x
+default:group:docentes:rwx
+default:mask::rwx
+default:other::---
+

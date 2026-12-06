@@ -1,0 +1,50 @@
+C:\> whoami & hostname & echo %date% %time%
+iub\estudiante1
+WIN-F3BU7IH7NV0
+06/12/2026 13:52:45,21
+C:\> gpresult /r /scope user
+Herramienta de resultados para la Directiva de grupos del sistema operativo Microsoft (R) Windows (R) v2.0
+RSOP datos para IUB\estudiante1 en WIN-F3BU7IH7NV0 : modo de inicio de sesion
+Configuracion del sistema operativo: Servidor miembro
+Version del sistema operativo: 10.0.20348
+Nombre de sitio: n/a
+Perfil movil: n/a
+Perfil local: C:\Users\estudiante1
+Conectado a un vinculo de baja velocidad?: No
+CONFIGURACION DE USUARIO
+------------------------
+Ultima vez que se aplico la Directiva de grupo: 06/12/2026 a las 13:12:37
+Directivas de grupo aplicadas desde: WIN-1G9J42MD04V.iub.local
+Umbral del vinculo de baja velocidad de las Directivas de grupo: 500 kbps
+Nombre de dominio: IUB
+Tipo de dominio: WindowsNT 4
+Objetos de directiva de grupo aplicados
+--------------------------------------
+n/a
+Los objetos GPO siguientes no se aplicaron porque fueron filtrados
+-----------------------------------------------------------------
+Directiva de grupo local
+Filtrar: No aplicado (vacio)
+El usuario es parte de los siguientes Grupos de seguridad
+--------------------------------------------------------
+Usuarios del dominio
+Todos
+Usuarios
+NT AUTHORITY\INTERACTIVE
+INICIO DE SESION EN LA CONSOLA
+Usuarios autentificados
+Esta compania
+LOCAL
+Identidad afirmada de la autoridad de autenticacion
+Nivel obligatorio medio
+C:\> net accounts
+Tiempo antes del cierre forzoso:                        Nunca
+Duracion min. de contrasena (dias):                     1
+Duracion max. de contrasena (dias):                     42
+Longitud minima de contrasena:                          7
+Duracion del historial de contrasenas:                  24
+Umbral de bloqueo:                                      Nunca
+Duracion de bloqueo (minutos):                          30
+Ventana de obs. de bloqueo (minutos):                   30
+Rol del servidor:                                       SERVIDOR
+Se ha completado el comando correctamente.

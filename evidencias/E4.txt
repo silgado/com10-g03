@@ -1,0 +1,16 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:27:37 -05 2026
+jose510@com10-g03:~$ getent group sudo; sudo -l -U est01a; sudo sshd -T | grep -Ei 'permitrootlogin|passwordauthentication'; sudo chage -l est01a
+sudo:x:27:jose510,admin_ti,tecnico_ti
+User est01a is not allowed to run sudo on com10-g03.
+permitrootlogin no
+passwordauthentication yes
+Last password change					: Oct 15, 2026
+Password expires					: Jan 13, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 1
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 7

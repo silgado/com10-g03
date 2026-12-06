@@ -1,0 +1,24 @@
+jose510@com10-g03:~$ whoami; hostname; TZ=America/Bogota date
+jose510
+com10-g03
+Sat Dec  5 20:36:35 -05 2026
+jose510@com10-g03:~$ sudo bash /usr/local/sbin/auditoria.sh; sudo tail -n 30 /var/log/auditoria.log
+===== Sun Dec  6 01:35:46 UTC 2026 · com10-g03 =====
+[1] Archivos con permiso o+w en /srv/datos/curso y grupos:
+Total: 1
+/srv/datos/curso/hallazgo_test.txt
+[2] Cuentas con UID 0 distintas de root:
+Total: 0
+[3] Cuentas sin contraseña en /etc/shadow:
+Total: 0
+[4] Archivos SUID/SGID en /srv/datos:
+Total: 0
+===== Sun Dec  6 01:36:35 UTC 2026 · com10-g03 =====
+[1] Archivos con permiso o+w en /srv/datos/curso y grupos:
+Total: 0
+[2] Cuentas con UID 0 distintas de root:
+Total: 0
+[3] Cuentas sin contraseña en /etc/shadow:
+Total: 0
+[4] Archivos SUID/SGID en /srv/datos:
+Total: 0
